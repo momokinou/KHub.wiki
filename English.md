@@ -23,7 +23,7 @@
     - Security:
     - Target platforms: PC, mobile if possible.
     - Hosting: client/torrent side.
-    - Technologies: Tauri. Rust/Framework JS to define.
+    - Technologies: Tauri. Rust/Svelte.
     - IHM: 16/9 then adapt. 1080p.
     - Testing: Automatic testing for each function.
     - Code:
